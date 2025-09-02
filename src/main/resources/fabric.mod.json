@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "duanytmod",
+	"version": "${version}",
+	"name": "DuanytMod",
+	"description": "这是一个用来学习的mod",
+	"authors": [
+		"Duan-yt"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/duanytmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.duanyt.duantymod.DuanytMod"
+		],
+		"fabric-datagen": [
+			"com.duanyt.duantymod.DuanytModDataGenerator"
+		],
+		"client": [
+			"com.duanyt.duantymod.DuanytModClient"
+		]
+	},
+	"mixins": [
+		"duanytmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
